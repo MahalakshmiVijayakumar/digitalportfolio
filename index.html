@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070914" />
+  <meta name="description" content="Mahalakshmi V — Software Developer portfolio, projects and experience." />
+  <title>Mahalakshmi V — Digital Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="progress-line" id="progressLine"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Mahalakshmi home"><span class="brand-mark">M</span><span>MAHALAKSHMI<span class="brand-dot">.</span>DEV</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#experience">Experience</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES <span class="eyebrow-line"></span> <span class="mono">SYS.01</span></div>
+        <p class="hero-kicker">HELLO, EARTHLING. I'M</p>
+        <h1>Mahalakshmi<span class="name-period">.</span><br><span class="gradient-text">Vijayakumar</span></h1>
+        <div class="role-line"><span class="role-prefix">I build</span> <span id="roleText">digital experiences</span><span class="typing-caret">_</span></div>
+        <p class="hero-description">Software developer with a creator's eye — building responsive web experiences, exploring backend logic, and turning ideas into useful digital products.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my universe <span>↗</span></a>
+          <a class="button button-ghost" href="#contact"><span class="play-icon">▶</span> Initiate contact</a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-label">BASE</span><span>Chennai, India</span></div>
+          <div><span class="meta-label">FOCUS</span><span>Web development</span></div>
+          <div><span class="meta-label">MODE</span><span class="online-text">● Building</span></div>
+        </div>
+      </div>
+      <div class="universe-stage reveal" id="universeStage" aria-label="Interactive 3D-inspired orbital illustration">
+        <div class="stage-label stage-label-top"><span class="tiny-cross">+</span> PERSONAL UNIVERSE <span class="mono">01 / 04</span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="planet planet-main"><div class="planet-shine"></div><div class="planet-ring"></div></div>
+        <div class="moon moon-one"></div><div class="moon moon-two"></div><div class="moon moon-three"></div>
+        <div class="float-chip chip-code"><span class="chip-icon">&lt;/&gt;</span><span><b>CODE</b><small>logic + craft</small></span></div>
+        <div class="float-chip chip-web"><span class="chip-icon">✳</span><span><b>WEB</b><small>design + build</small></span></div>
+        <div class="float-chip chip-data"><span class="chip-icon">⌘</span><span><b>DATA</b><small>structure + flow</small></span></div>
+        <div class="stage-coordinate mono">13°04' N<br>80°16' E</div>
+        <div class="stage-bottom"><span class="pulse-ring"></span> SYSTEMS ONLINE <span class="stage-bottom-right mono">SCROLL TO EXPLORE ↓</span></div>
+      </div>
+      <div class="scroll-cue"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section intro-section" id="about">
+      <div class="section-index mono">01 <span>/</span> THE HUMAN BEHIND THE SCREEN</div>
+      <div class="about-grid">
+        <div class="section-heading reveal"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curiosity is my<br><span class="gradient-text">favorite tool.</span></h2></div>
+        <div class="about-copy reveal"><p class="lead">I’m a developer who enjoys the space where thoughtful design meets practical engineering.</p><p>My work includes building responsive business websites with WordPress and Elementor, alongside hands-on projects with HTML, CSS, JavaScript, Python, Django, and MySQL. I care about clean layouts, accessible experiences, and interfaces that feel good to use.</p><div class="signature-line"><span class="signature-mark">M.</span><span><b>Build with intention.</b><small>Learn, make, iterate.</small></span></div></div>
+      </div>
+      <div class="stats-strip reveal"><div class="stat"><strong>05<span>+</span></strong><span>Business websites</span></div><div class="stat"><strong>04</strong><span>Featured projects</span></div><div class="stat"><strong>FULL<span>-</span>STACK</strong><span>Learning by building</span></div><div class="stat stat-note"><span class="stat-orbit">✳</span><span>Every project is<br>a new planet to explore.</span></div></div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-index mono">02 <span>/</span> MY TOOLKIT</div>
+      <div class="section-title-row reveal"><div><p class="eyebrow">SKILLS & TECHNOLOGIES</p><h2>Tools of the <span class="gradient-text">trade.</span></h2></div><p class="section-side-copy">The right tool for the right problem.<br>Tap a skill to inspect its role.</p></div>
+      <div class="skill-layout">
+        <div class="skill-orbit-panel reveal"><div class="skill-orbit-ring ring-a"></div><div class="skill-orbit-ring ring-b"></div><div class="skill-core"><span>DEV</span><small>TOOLKIT</small></div><button class="orbit-skill s-html" data-skill="HTML">HTML</button><button class="orbit-skill s-css" data-skill="CSS">CSS</button><button class="orbit-skill s-js" data-skill="JavaScript">JS</button><button class="orbit-skill s-python" data-skill="Python">PY</button><button class="orbit-skill s-django" data-skill="Django">DJ</button><button class="orbit-skill s-db" data-skill="MySQL">SQL</button><span class="orbit-star star-a">✦</span><span class="orbit-star star-b">✧</span></div>
+        <div class="skill-details reveal"><div class="skill-detail-top"><span class="eyebrow">SELECTED MODULE</span><span class="module-code mono">MOD_001</span></div><h3 id="skillTitle">HTML & CSS</h3><p id="skillDescription">The foundation of accessible, responsive interfaces — semantic structure, layouts, visual systems, and reusable styling.</p><div class="skill-tags" id="skillTags"><span>Responsive UI</span><span>Flexbox / Grid</span><span>Accessibility basics</span></div><div class="skill-list"><div><span>FRONT END</span><p>HTML · CSS · JavaScript · ReactJS · Bootstrap</p></div><div><span>BACK END</span><p>Python · Django</p></div><div><span>DATABASE</span><p>MySQL</p></div><div><span>CMS & BUILDERS</span><p>WordPress · Elementor</p></div></div><p class="micro-hint">↳ Select another orbit module to explore</p></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-index mono">03 <span>/</span> MISSIONS COMPLETED</div>
+      <div class="section-title-row reveal"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects from my <span class="gradient-text">universe.</span></h2></div><p class="section-side-copy">A selection of experiments,<br>applications, and client work.</p></div>
+      <div class="project-filter reveal"><button class="filter-btn active" data-filter="all">All missions <span>04</span></button><button class="filter-btn" data-filter="web">Web</button><button class="filter-btn" data-filter="python">Python</button><button class="filter-btn" data-filter="backend">Backend</button></div>
+      <div class="project-grid">
+        <article class="project-card project-featured reveal" data-category="web"><div class="project-art art-athletica"><div class="art-grid"></div><span class="art-label mono">MISSION 001</span><div class="athlete-word">ATHLETICA<span>NET</span></div><div class="art-swoosh"></div><span class="art-foot mono">SPORT / DIGITAL EXPERIENCE</span></div><div class="project-info"><div class="project-info-top"><span class="project-type">FRONT-END EXPERIENCE</span><span class="project-number mono">01 — 04</span></div><h3>Athletica Net</h3><p>A responsive athlete-focused website showcasing projects, skills, and professional experience with smooth navigation and interactive elements.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><button class="text-link project-open" data-project="athletica">Mission details <span>↗</span></button></div></article>
+        <article class="project-card reveal" data-category="backend"><div class="project-art art-study"><span class="art-label mono">MISSION 002</span><div class="study-window"><div class="window-dots">● ● ●</div><div class="window-title">STUDY<span> / MANAGER</span></div><div class="window-row"><i></i><b></b><em></em></div><div class="window-row short"><i></i><b></b><em></em></div><div class="window-row"><i></i><b></b><em></em></div><div class="window-chart">▂ ▄ ▆ ▃ ▇ ▅ ▉</div></div><span class="art-foot mono">DATA / CONTROL / FLOW</span></div><div class="project-info"><div class="project-info-top"><span class="project-type">BACK-END APPLICATION</span><span class="project-number mono">02 — 04</span></div><h3>Study Management System</h3><p>A Django-based system with CRUD operations, authentication, admin interface, role-based access, and MySQL data management.</p><div class="tag-row"><span>Python</span><span>Django</span><span>MySQL</span></div><button class="text-link project-open" data-project="study">Mission details <span>↗</span></button></div></article>
+        <article class="project-card reveal" data-category="python"><div class="project-art art-quiz"><span class="art-label mono">MISSION 003</span><div class="quiz-console"><div class="quiz-top mono">QUIZ_PROTOCOL.exe <span>● ● ●</span></div><div class="quiz-question">Which path<br>will you choose<span>?</span></div><div class="quiz-option selected">A. Explore <b>↗</b></div><div class="quiz-option">B. Retry <b>↻</b></div><div class="quiz-option">C. Exit <b>×</b></div></div><span class="art-foot mono">LOGIC / QUESTIONS / SCORE</span></div><div class="project-info"><div class="project-info-top"><span class="project-type">CLI APPLICATION</span><span class="project-number mono">03 — 04</span></div><h3>MCQ Quiz Application</h3><p>A command-line quiz app with a structured question bank, grading logic, and instant feedback in a simple CLI flow.</p><div class="tag-row"><span>Python</span><span>Logic</span><span>CLI</span></div><button class="text-link project-open" data-project="quiz">Mission details <span>↗</span></button></div></article>
+        <article class="project-card reveal" data-category="web"><div class="project-art art-wordpress"><span class="art-label mono">MISSION 004</span><div class="wp-window"><div class="wp-sidebar"><b>W</b><i></i><i></i><i></i><i></i></div><div class="wp-page"><span class="wp-nav">SECURITY <i>ABOUT　 SERVICES　 CONTACT</i></span><div class="wp-hero">PROTECTION<br><span>YOU CAN TRUST.</span><small>Professional security solutions</small></div><div class="wp-blocks"><i></i><i></i><i></i></div></div></div><span class="art-foot mono">CLIENT WORK / WORDPRESS</span></div><div class="project-info"><div class="project-info-top"><span class="project-type">CLIENT WEBSITE BUILD</span><span class="project-number mono">04 — 04</span></div><h3>UK Security Websites</h3><p>Built and customized responsive business websites with WordPress and Elementor, including service pages, navigation, contact forms, and calls to action.</p><div class="tag-row"><span>WordPress</span><span>Elementor</span><span>Responsive UI</span></div><button class="text-link project-open" data-project="wordpress">Mission details <span>↗</span></button></div></article>
+      </div>
+      <p class="projects-note mono">* Client website links and repository links can be added after you confirm which are public and shareable.</p>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="section-index mono">04 <span>/</span> FLIGHT LOG</div>
+      <div class="section-title-row reveal"><div><p class="eyebrow">EXPERIENCE & EDUCATION</p><h2>My journey, <span class="gradient-text">in orbit.</span></h2></div><p class="section-side-copy">Every chapter added a new<br>skill to the mission.</p></div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><div class="timeline-marker"><span></span></div><div class="timeline-date mono">APR 2026 — PRESENT</div><div class="timeline-content"><div class="timeline-head"><h3>Web Developer / WordPress Developer</h3><span class="timeline-status">CURRENT ORBIT</span></div><p class="timeline-company">MHZ <span>· Chennai, India</span></p><p>Developing responsive business websites using WordPress and Elementor. Customizing pages, layouts, menus, service sections, and contact forms for UK-based security service businesses.</p><div class="tag-row"><span>WordPress</span><span>Elementor</span><span>Responsive design</span></div></div></div>
+        <div class="timeline-item reveal"><div class="timeline-marker"><span></span></div><div class="timeline-date mono">2021 — APR 2025</div><div class="timeline-content"><div class="timeline-head"><h3>Content Analyst</h3></div><p class="timeline-company">Thirsty Crowz</p><p>Previous professional experience in content analysis, bringing attention to detail and structured thinking to digital work.</p></div></div>
+        <div class="timeline-item reveal"><div class="timeline-marker"><span></span></div><div class="timeline-date mono">2018 — 2019</div><div class="timeline-content"><div class="timeline-head"><h3>Content Writer</h3></div><p class="timeline-company">ENGG Design</p><p>Built a foundation in clear communication and content creation.</p></div></div>
+        <div class="timeline-item reveal"><div class="timeline-marker"><span></span></div><div class="timeline-date mono">2013 — 2017</div><div class="timeline-content"><div class="timeline-head"><h3>B.E. — Electronics and Communication Engineering</h3></div><p class="timeline-company">Mailam Engineering College · Tamil Nadu</p><p>CGPA: 7.01 / 10</p></div></div>
+      </div>
+      <div class="cert-row reveal"><div><span class="cert-icon">✦</span><span><b>Python Full-Stack Course</b><small>Besant Technologies</small></span></div><div><span class="cert-icon">✧</span><span><b>Introduction to Software Technologies</b><small>Software Foundation Tamil Nadu Summer Camp</small></span></div></div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-stars" aria-hidden="true"></div>
+      <div class="section-index mono">05 <span>/</span> OPEN A CHANNEL</div>
+      <div class="contact-content reveal"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make something<br><span class="gradient-text">out of this world.</span></h2><p>Have an opportunity, an idea, or a challenge? I'd love to hear about it.</p><a class="button button-primary" href="mailto:mahalakshmi.profe@gmail.com">Send a transmission <span>↗</span></a><div class="contact-links"><a href="mailto:mahalakshmi.profe@gmail.com">mahalakshmi.profe@gmail.com</a><span>·</span><a href="tel:+918072078873">+91 80720 78873</a></div><p class="contact-social-note">Add your LinkedIn and GitHub profile URLs here before publishing.</p></div>
+      <div class="contact-orb orb-a"></div><div class="contact-orb orb-b"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">M</span><span>MAHALAKSHMI<span class="brand-dot">.</span>DEV</span></a><span class="mono footer-center">CRAFTED WITH CURIOSITY · 2026</span><a class="back-top mono" href="#home">BACK TO TOP ↑</a></footer>
+
+  <dialog class="project-modal" id="projectModal"><button class="modal-close" id="modalClose" aria-label="Close project details">×</button><p class="eyebrow" id="modalEyebrow">MISSION FILE</p><h2 id="modalTitle">Project</h2><p id="modalDescription"></p><div class="tag-row" id="modalTags"></div><div class="modal-disclaimer">Add a live demo or GitHub repository link when available.</div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
